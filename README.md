@@ -1,3 +1,11 @@
+<!-- 門面開始 -->
+<p align="center"><a href="#畫面"><img src="docs/cover.webp" alt="小店 LINE 客服：半夜問幾點開門，它會回" width="100%"></a></p>
+
+<p align="center"><a href="#畫面"><img alt="先看畫面" src="https://img.shields.io/badge/%E2%96%B6%20%E5%85%88%E7%9C%8B%E7%95%AB%E9%9D%A2-23803a?style=for-the-badge"></a> <a href="https://line.me/ti/p/xzHT2IywOM"><img alt="加 LINE 問" src="https://img.shields.io/badge/%F0%9F%92%AC%20%E5%8A%A0%20LINE%20%E5%95%8F%E6%9E%97%E5%85%B6%E8%A1%9E-06C755?style=for-the-badge"></a> <a href="LICENSE"><img alt="Apache-2.0 授權" src="https://img.shields.io/badge/%E5%85%8D%E8%B2%BB%E9%96%8B%E6%BA%90%20Apache_2.0-5d667a?style=for-the-badge"></a></p>
+
+<p align="center"><sub>LINE FAQ bot for small shops with owner hand-off cards and optional Claude answers.</sub></p>
+<!-- 門面結束 -->
+
 # tw-line-faq-bot｜小店 LINE 客服機器人
 
 客人在 LINE 官方帳號問問題，機器人先照你寫好的問答（FAQ）自動回。
@@ -21,6 +29,14 @@
 > 範例的「示範茶飲」、價格、地址全部是虛構的，請換成你自己的。機器人回覆原則上僅供參考，價格、承諾、退款等事項請以店家本人確認為準。
 
 ---
+
+<!-- 畫面開始 -->
+## 畫面
+
+<table><tr><td width="76%"><img src="docs/shot-desktop.webp" alt="電腦版畫面"></td><td width="24%"><img src="docs/shot-mobile.webp" alt="手機版畫面"></td></tr></table>
+
+<sub>畫面裡的店名、人名、地址、電話都是示範資料。</sub>
+<!-- 畫面結束 -->
 
 ## 適合誰
 
